@@ -20,12 +20,20 @@ This Python project manages bookstore inventory and analyzes daily sales data. I
 ## Output Visualizations
 ### 1. Sales by Genre (Bar Chart)
 ![Bar Chart](images/bar_chart.png)
+<img width="771" height="572" alt="image" src="https://github.com/user-attachments/assets/390ca16b-04c3-4da2-ae0d-b9ba9efb27c6" />
+
 
 ### 2. Monthly Sales Trends (Line Graph)
 ![Line Graph](images/line_graph.png)
+<img width="757" height="570" alt="image" src="https://github.com/user-attachments/assets/bfc07e38-0855-46b1-b556-b246c8abc833" />
+
 
 ### 3. Revenue Share by Genre (Pie Chart)
 ![Pie Chart](images/pie_chart.png)
+<img width="637" height="517" alt="image" src="https://github.com/user-attachments/assets/ad23ad57-0fb0-4672-ae7c-9623471b0a2c" />
+
 
 ### 4. Price vs Sales Volume (Heatmap)
+<img width="675" height="542" alt="image" src="https://github.com/user-attachments/assets/f8af1ee5-0811-49d6-bf07-cb73371d5e00" />
+
 ![Heatmap](images/heatmap.png)
